@@ -3,6 +3,8 @@
 # dependencies = ["pillow>=12"]
 # ///
 
+"""no longer in use; preserved as archive"""
+
 import argparse
 import base64
 import io
